@@ -1,0 +1,146 @@
+.help-page {
+  min-height: 100vh;
+  background: var(--cream);
+  padding-bottom: 40px;
+}
+
+.help-header {
+  background: var(--forest-green);
+  color: white;
+  padding: 24px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.help-header .back-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  font-family: var(--font-primary);
+}
+
+.help-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.help-content {
+  padding: 24px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.help-intro {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.help-intro p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--charcoal);
+  margin: 0;
+}
+
+.helplines-section h2 {
+  font-size: 24px;
+  color: var(--charcoal);
+  margin-bottom: 24px;
+}
+
+.helpline-category {
+  margin-bottom: 32px;
+}
+
+.category-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--terracotta);
+}
+
+.helpline-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.helpline-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.helpline-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.helpline-info {
+  flex: 1;
+}
+
+.helpline-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin: 0 0 6px 0;
+}
+
+.helpline-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.helpline-number {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--forest-green);
+  text-decoration: none;
+  padding: 12px 20px;
+  background: rgba(45, 80, 22, 0.1);
+  border-radius: 8px;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.helpline-number:hover {
+  background: var(--forest-green);
+  color: white;
+  transform: scale(1.05);
+}
+
+.help-footer {
+  background: linear-gradient(135deg, #F5EDE0 0%, #F8F3EB 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 40px;
+  border-left: 4px solid var(--golden);
+}
+
+.help-footer p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--charcoal);
+  margin: 8px 0;
+}
+
+.help-footer strong {
+  color: var(--terracotta);
+}
+
